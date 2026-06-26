@@ -1,0 +1,15 @@
+name = "telegram-support-bot-pro"
+main = "src/index.js"
+compatibility_date = "2026-06-25"
+
+# بعد از ساخت KV، مقدار id را با خروجی دستور wrangler kv namespace create جایگزین کن.
+[[kv_namespaces]]
+binding = "SUPPORT_BOT_KV"
+id = "db04f5396b274910b0a3dc1e4adf5e29"
+
+[vars]
+BUSINESS_NAME = "پشتیبانی"
+SUPPORT_PHONE_1 = "021-49045000"
+SUPPORT_PHONE_2 = "021-96612850"
+ADMIN_IDS = "8852035760"
+TIMEZONE = "Asia/Tehran"

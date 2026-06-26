@@ -1,0 +1,3 @@
+# فقط برای تست لوکال. برای دیپلوی اصلی از wrangler secret put استفاده کن.
+BOT_TOKEN=PUT_YOUR_BOT_TOKEN_HERE
+WEBHOOK_SECRET=PUT_A_LONG_RANDOM_SECRET_HERE
